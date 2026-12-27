@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  OpenCore config.plist fragment for this VM.
+  Add this dict as one item of the top-level Kernel > Block array.
+  Do not replace the whole config.plist with this fragment.
+  Why: iMac20,1 makes macOS expect a Broadcom UART Bluetooth controller;
+  bluetoothd then loops when /dev/cu.BLTH does not exist. See Reims-Go #299.
+-->
+<plist version="1.0">
+<array>
+    <dict>
+        <key>Arch</key>
+        <string>Any</string>
+        <key>Comment</key>
+        <string>Block Bluetooth: none in VM</string>
+        <key>Enabled</key>
+        <true/>
+        <key>Identifier</key>
+        <string>com.apple.iokit.IOBluetoothFamily</string>
+        <key>MaxKernel</key>
+        <string></string>
+        <key>MinKernel</key>
+        <string></string>
+        <key>Strategy</key>
+        <string>Exclude</string>
+    </dict>
+</array>
+</plist>
