@@ -17,23 +17,13 @@
 | 原生 Wi‑Fi | **不支持**：当前 WHPX x86 架构没有模拟 AirPort 硬件 |
 | 安装盘 | 安装完成后已从虚拟机弹出 |
 
-## 快速证据
+## 最终实机截图
 
-修复前，macOS 只看到一个 13 MB、`No Kext Loaded` 的通用显示设备：
+这张「系统信息 + 关于本机 + 系统设置」截图展示修复后的最终状态：macOS Tahoe 26.7.5、Reims 虚拟 GPU（GeForce RTX 3070 Laptop GPU，7.8 GB）以及恢复后的彩色桌面。
 
-![修复前：13 MB VRAM、No Kext Loaded](assets/01-before-gpu-generic.png)
+![修复后的系统信息：RTX 3070 Laptop GPU 7.8 GB，macOS Tahoe 26.7.5](assets/system-info-final.png)
 
-修复后，同一个虚拟机识别到 RTX 3070 Laptop GPU、7.8 GB VRAM 和 Metal 3：
-
-![修复后：7.8 GB VRAM、Metal 3](assets/02-after-gpu-metal.png)
-
-三个 Reims 客户机内核扩展全部加载：
-
-![修复后：Reims 驱动已加载](assets/03-after-kexts-loaded.png)
-
-桌面恢复彩色壁纸与半透明效果（终端窗口和天气组件已模糊处理）：
-
-![修复后的 macOS 桌面](assets/04-desktop-after-fix.png)
+> 截图已脱敏：三处序列号、Hardware UUID、Provisioning UDID 和底部账号名用不透明占位替换；天气组件已做不可逆模糊。修复前的 13 MB / `No Kext Loaded` 现象、Metal 3 与三个 kext 的验证输出保留在下方文字和文档中。
 
 ## 测试环境
 
@@ -102,7 +92,7 @@ macOS 里只有 `Hardware Port: Ethernet` 的 `virtio-net` 虚拟网卡，没有
 | [04 · Wi‑Fi 边界](docs/04-wifi-limitations.md) | 官方限制、NAT / Npcap 桥接、原生 Wi‑Fi 与连续互通 |
 | [05 · 更新与备份](docs/05-updates-and-backups.md) | 系统更新、运行时升级、OpenCore 自定义修改保护 |
 | [06 · Issues 与上游资料索引](docs/06-issues-and-references.md) | 查过的 Issue、文档与每条线索是否适用 |
-| [07 · 隐私与脱敏说明](docs/07-privacy-redaction.md) | 删除了什么、截图如何裁剪、哪些内容只保留在本机 |
+| [07 · 隐私与脱敏说明](docs/07-privacy-redaction.md) | 删除了什么、截图如何遮盖与模糊、哪些内容只保留在本机 |
 
 ## 可复用片段
 

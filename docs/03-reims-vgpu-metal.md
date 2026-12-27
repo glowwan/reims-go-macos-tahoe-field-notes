@@ -105,7 +105,7 @@ kmutil showloaded | grep -E 'ai\.aneesiqbal\.(graft|RgfxGate|ReimsGraphics)'
 
 ### System Profiler
 
-![修复后的 GPU 与 Metal](../assets/02-after-gpu-metal.png)
+![修复后的系统信息：RTX 3070 Laptop GPU 7.8 GB、macOS Tahoe 26.7.5](../assets/system-info-final.png)
 
 文字版：
 
@@ -136,7 +136,7 @@ ai.aneesiqbal.RgfxGate       (1.0.0)
 ai.aneesiqbal.ReimsGraphics  (1.0.0)
 ```
 
-完整脱敏截图见 [03-after-kexts-loaded.png](../assets/03-after-kexts-loaded.png)。
+`kmutil showloaded` 的终端文字输出如上；最终实机截图见本节上方。
 
 ### 宿主机日志里程碑
 
@@ -151,7 +151,7 @@ the display shows IOSurface ...
 
 ### 桌面视觉
 
-彩色壁纸恢复，透明、模糊、组件圆角与 Dock 半透明效果正常。见 [04-desktop-after-fix.png](../assets/04-desktop-after-fix.png)（终端与天气组件已模糊）。
+彩色壁纸恢复，透明、模糊、组件圆角与 Dock 半透明效果正常；最终实机截图见本节上方（序列号、UUID、账号名已替换为占位符，天气组件已模糊）。
 
 ## 最终 OpenCore 需要同时保留的内容
 
